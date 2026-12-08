@@ -2,6 +2,12 @@
 ================================================================================
 
 ))
+Virer la fenêtre level generated successful en cas d'annulatio
+
+))
+Ajouter le sprite GROUND BACKROOM POUR les tiled texture ceiling & ground
+
+))
 Si charger un niveau existant, le fermer et créer un nouveau ==> ERREUR=====================OK
 
 ))
