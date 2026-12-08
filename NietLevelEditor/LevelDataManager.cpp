@@ -595,7 +595,6 @@ bool LevelDataManager::generateLevel(const TableModel &tableModel, const QString
 {
     if(!tableModel.checkLevelData())
     {
-
         QString str;
         bool playerDepartureNotSet = !tableModel.playerDepartureLevelSet();
         bool endLevelNotSet = !tableModel.endLevelSet();
@@ -626,6 +625,10 @@ bool LevelDataManager::generateLevel(const TableModel &tableModel, const QString
     if(file.exists())
     {
         file.remove();
+    }
+    else
+    {
+        return false;
     }
     m_ini.clear();
     m_ini.setValue("Level", "weight", std::to_string(tableModel.getTableSize().first));
